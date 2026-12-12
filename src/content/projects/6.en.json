@@ -1,17 +1,19 @@
 {
   "title": "Alzheimer's detection from 3D MRI",
-  "description": "Detecting the stages of Alzheimer's disease from 3D MRI, with the explainability of the decision as the real subject.",
+  "description": "Classifying 3D MRI into four ordered stages of Alzheimer's disease with a model that reasons over brain regions, then checking which regions really drive its decision.",
   "image": "/assets/images/projects/alzheimer.jpg",
   "technologies": [
     "Python",
     "PyTorch",
     "3D MRI",
-    "Explainability"
+    "Transformer",
+    "Explainability",
+    "Captum"
   ],
-  "github": "",
-  "demo": "",
+  "github": "https://github.com/melissa-colin/alzheimer-irm-adni",
+  "demo": "/assets/docs/alzheimer-irm-rapport.pdf",
   "category": "Vision",
   "featured": false,
   "order": 50,
-  "detail": "Third-year computer vision project, supervised by Michaël Clément. Detecting the stages of Alzheimer's disease from anonymised 3D brain MRI, comparing the possible strategies: 2D slices, patches, or whole volumes.\n\nWhat interests me here is not the classification score but the explainability of the decision: identifying which brain regions weigh most in the prediction. It is the direct continuation of my first paper, which compared LIME, SHAP and Grad-CAM.\n\nJust started: data exploration is under way."
+  "detail": "Third-year computer vision project at ENSEIRB-MATMECA, supervised by Michaël Clément, with Manal El Abboudi, Aïche Kane and Noé Offredo. On 817 MRI scans from the ADNI database, the model sorts each patient into four ordered stages: healthy, stable mild impairment, progressing mild impairment, and Alzheimer's disease.\n\nThe brain is split into 113 regions adapted from the Harvard-Oxford atlas. A selector keeps 24 of them per patient, a 3D CNN encodes each kept region and a transformer combines them. An ordinal head outputs a severity score and three learned thresholds. The same model also separates healthy subjects from patients: AUC of 0.94 for CN vs AD and a weighted kappa of 0.66 over the four stages, on par with baselines we retrained on the same split.\n\nThe real subject is explainability, following up on my first paper comparing LIME, SHAP and Grad-CAM. Ten methods rank the regions, and we keep only those they agree on: hippocampus, amygdala, parahippocampal gyrus and planum polare. We then check them. Erasing their content drops the kappa from 0.66 to 0.44, against 0.64 for as many random regions, and the region ranking passes a randomised-weights sanity check. The report also shows the limits: this consensus partly depends on the prior given to the selector, and voxel maps are for illustration only."
 }

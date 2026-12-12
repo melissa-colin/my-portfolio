@@ -1,17 +1,19 @@
 {
   "title": "Détection d'Alzheimer sur IRM 3D",
-  "description": "Détecter les stades de la maladie d'Alzheimer sur IRM 3D, avec l'explicabilité de la décision comme vrai sujet.",
+  "description": "Classer des IRM 3D en quatre stades ordonnés de la maladie d'Alzheimer avec un modèle qui raisonne par zones du cerveau, puis vérifier quelles zones portent vraiment sa décision.",
   "image": "/assets/images/projects/alzheimer.jpg",
   "technologies": [
     "Python",
     "PyTorch",
     "IRM 3D",
-    "Explicabilité"
+    "Transformer",
+    "Explicabilité",
+    "Captum"
   ],
-  "github": "",
-  "demo": "",
+  "github": "https://github.com/melissa-colin/alzheimer-irm-adni",
+  "demo": "/assets/docs/alzheimer-irm-rapport.pdf",
   "category": "Vision",
   "featured": false,
   "order": 50,
-  "detail": "Projet de vision par ordinateur 3A, encadré par Michaël Clément. Détecter les stades de la maladie d'Alzheimer à partir d'IRM cérébrales 3D anonymisées, en comparant les stratégies possibles : coupes 2D, patchs, ou volumes entiers.\n\nCe qui m'intéresse ici n'est pas le score de classification mais l'explicabilité de la décision : identifier les régions du cerveau qui pèsent le plus dans la prédiction. C'est le prolongement direct de mon premier article, qui comparait LIME, SHAP et Grad-CAM.\n\nProjet tout juste démarré : l'exploration des données est en cours."
+  "detail": "Projet de vision par ordinateur de 3e année à l'ENSEIRB-MATMECA, encadré par Michaël Clément, avec Manal El Abboudi, Aïche Kane et Noé Offredo. Sur 817 IRM de la base ADNI, le modèle classe chaque patient en quatre stades ordonnés : sain, troubles légers stables, troubles légers qui évoluent, malade.\n\nLe cerveau est découpé en 113 zones adaptées de l'atlas Harvard-Oxford. Un sélecteur en garde 24 par patient, un CNN 3D encode chaque zone gardée et un transformer les combine. Une tête ordinale donne un score de gravité et trois seuils appris. Le même modèle sert aussi à séparer sains et malades : AUC de 0,94 en CN contre AD et kappa pondéré de 0,66 sur les quatre stades, au niveau de méthodes de référence que nous avons réentraînées sur le même découpage.\n\nLe vrai sujet est l'explicabilité, dans le prolongement de mon premier article qui comparait LIME, SHAP et Grad-CAM. Dix méthodes classent les zones, et nous ne gardons que celles sur lesquelles elles s'accordent : hippocampe, amygdale, gyrus parahippocampique et planum polare. Nous les vérifions ensuite. Effacer leur contenu fait chuter le kappa de 0,66 à 0,44, contre 0,64 pour autant de zones tirées au hasard, et le classement des zones passe le contrôle d'un modèle aux poids aléatoires. Le rapport montre aussi les limites : ce consensus dépend en partie de l'a priori donné au sélecteur, et les cartes au voxel ne servent qu'à illustrer."
 }

@@ -16,8 +16,10 @@ const categories = [...new Set(projects.map((x: any) => x.category))];
 const demoLabel = (demo: string) =>
   demo && demo.includes('hal.science')
     ? 'Publication'
-    : demo && demo.endsWith('.pdf')
-      ? (locale === 'fr' ? 'Présentation (PDF)' : 'Slides (PDF)')
+    : demo && demo.endsWith('rapport.pdf')
+      ? (locale === 'fr' ? 'Rapport (PDF)' : 'Report (PDF)')
+      : demo && demo.endsWith('.pdf')
+        ? (locale === 'fr' ? 'Présentation (PDF)' : 'Slides (PDF)')
       : p.viewLive;
 ---
 
