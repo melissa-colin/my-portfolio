@@ -9,6 +9,7 @@
     "skillsSection": {
       "notable": [
         "Bourse d'excellence <a href=\"https://www.mitacs.ca/fr/programmes/globalink/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-600 dark:text-red-500 hover:underline\">Mitacs Globalink</a> : stage de recherche au Vision &amp; Learning Lab de l'Université d'Alberta, sur la génération de mouvement 3D guidée par la physique",
+        "Co-autrice d'un article accepté à <a href=\"https://openreview.net/forum?id=qIfINwyZSV\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-600 dark:text-red-500 hover:underline\">ICLR 2027</a> : X-Dancers, génération de chorégraphies de groupe en 3D, issu de mon stage à l'Université d'Alberta",
         "Mon premier article évalué par les pairs, publié à 20 ans : une étude empirique d'architectures ViT et CNN, présentée à <a href=\"https://hal.science/hal-04641791v1\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-600 dark:text-red-500 hover:underline\">PFIA 2024</a>",
         "Classée parmi les 3 premières (3/93) de la filière informatique de l'ENSEIRB-MATMECA, et lauréate d'une compétition nationale d'innovation avec EcoSort",
         "Vice-présidente du forum de recrutement <a href=\"https://www.ingenib.fr/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-600 dark:text-red-500 hover:underline\">Ingenib</a> de l'ENSEIRB-MATMECA (équipe de 22 personnes)"
@@ -124,8 +125,8 @@
         "label": "Article évalué par les pairs (RJCIA / PFIA 2024)"
       },
       {
-        "value": "60 → 90 %",
-        "label": "Précision en production sur 100k+ vidéos (Cali)"
+        "value": "ICLR 2027",
+        "label": "Article accepté, co-autrice (X-Dancers)"
       }
     ]
   },

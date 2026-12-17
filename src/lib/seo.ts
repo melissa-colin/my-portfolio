@@ -124,9 +124,15 @@ export function scholarlyArticleSchemas() {
       '@context': 'https://schema.org',
       '@type': 'ScholarlyArticle',
       name: 'X-Dancers: Group Choreography as Masked Completion of a Formation-Grounded Group Motion Tensor',
-      author: ['Yilin Wang', 'Siyuan Li'].map((name) => ({ '@type': 'Person', name }))
-        .concat([{ '@id': `${BASE_URL}/#person` } as any])
-        .concat(['Jing Wang', 'Hang Zhou', 'Hai Jiang', 'Li Cheng'].map((name) => ({ '@type': 'Person', name }))),
+      author: [
+        { '@type': 'Person', name: 'Yilin Wang' },
+        { '@type': 'Person', name: 'Siyuan Li' },
+        { '@id': `${BASE_URL}/#person` },
+        { '@type': 'Person', name: 'Jing Wang' },
+        { '@type': 'Person', name: 'Hang Zhou' },
+        { '@type': 'Person', name: 'Hai Jiang' },
+        { '@type': 'Person', name: 'Li Cheng' },
+      ],
       datePublished: '2027',
       publisher: 'International Conference on Learning Representations (ICLR 2027)',
       url: 'https://openreview.net/forum?id=qIfINwyZSV',

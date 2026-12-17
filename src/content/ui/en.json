@@ -71,6 +71,7 @@
       "notableTitle": "Notable Achievements",
       "notable": [
         "<a href=\"https://www.mitacs.ca/en/programs/globalink/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-600 dark:text-red-500 hover:underline\">Mitacs Globalink</a> research excellence scholarship: research internship at the University of Alberta's Vision &amp; Learning Lab, on physics-grounded 3D motion generation",
+        "Co-author of a paper accepted at <a href=\"https://openreview.net/forum?id=qIfINwyZSV\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-600 dark:text-red-500 hover:underline\">ICLR 2027</a>: X-Dancers, 3D group choreography generation, from my internship at the University of Alberta",
         "My first peer-reviewed paper, published at age 20: an empirical study of ViT and CNN architectures, presented at <a href=\"https://hal.science/hal-04641791v1\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-600 dark:text-red-500 hover:underline\">PFIA 2024</a>",
         "Ranked among the top 3 (3/93) of ENSEIRB-MATMECA's computer-science track, and winner of a national innovation competition with EcoSort",
         "Vice-president of ENSEIRB-MATMECA's <a href=\"https://www.ingenib.fr/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-red-600 dark:text-red-500 hover:underline\">Ingenib</a> recruitment forum (team of 22)"
@@ -124,8 +125,8 @@
         "label": "Peer-reviewed paper (RJCIA / PFIA 2024)"
       },
       {
-        "value": "60 → 90%",
-        "label": "Production accuracy on 100k+ videos (Cali)"
+        "value": "ICLR 2027",
+        "label": "Accepted paper, co-author (X-Dancers)"
       }
     ]
   },
