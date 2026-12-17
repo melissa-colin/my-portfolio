@@ -27,8 +27,8 @@ const PAGES: Record<string, Record<Locale, PageMeta>> = {
     en: { title: 'AI Research Projects | Melissa Colin | 3D Vision & Model Architectures', description: "Melissa Colin's AI research projects: model-architecture design, 3D human vision, constraints by construction. Implementations of ViT, CNN, Transformers and differentiable optimisation.", keywords: 'projects, research, architectures, 3D human vision' },
   },
   publications: {
-    fr: { title: 'Publications Recherche IA | Mélissa Colin | Architectures de modèles', description: "Recherches et publications de Mélissa Colin : architectures de modèles de fondation pour la vision 3D humaine, contraintes par construction. Auteure à PFIA 2024 (étude empirique d'architectures ViT et CNN).", keywords: 'publications, recherche IA, architectures, PFIA 2024' },
-    en: { title: 'AI Research Publications | Melissa Colin | Model Architectures', description: 'Research and publications by Melissa Colin: foundation-model architectures for 3D human vision, constraints by construction. Author at PFIA 2024 (empirical study of ViT and CNN architectures).', keywords: 'publications, AI research, model architectures, PFIA 2024' },
+    fr: { title: 'Publications Recherche IA | Mélissa Colin | Architectures de modèles', description: "Recherches et publications de Mélissa Colin : architectures de modèles de fondation pour la vision 3D humaine, contraintes par construction. Co-auteure à ICLR 2027 (X-Dancers, génération de chorégraphies de groupe) et auteure à PFIA 2024 (étude empirique d'architectures ViT et CNN).", keywords: 'publications, recherche IA, architectures, ICLR 2027, PFIA 2024' },
+    en: { title: 'AI Research Publications | Melissa Colin | Model Architectures', description: 'Research and publications by Melissa Colin: foundation-model architectures for 3D human vision, constraints by construction. Co-author at ICLR 2027 (X-Dancers, group choreography generation) and author at PFIA 2024 (empirical study of ViT and CNN architectures).', keywords: 'publications, AI research, model architectures, ICLR 2027, PFIA 2024' },
   },
   experience: {
     fr: { title: 'Expérience Professionnelle IA | Mélissa Colin | Stages & Missions', description: "Expérience professionnelle de Mélissa Colin en intelligence artificielle : stages, missions, projets industriels. Parcours étudiant ingénieur IA ENSEIRB-MATMECA.", keywords: 'expérience IA, stages, missions' },
@@ -117,8 +117,27 @@ export function personSchema(locale: Locale) {
   };
 }
 
-/** The PFIA 2024 paper as a ScholarlyArticle authored by the Person entity. */
-export function scholarlyArticleSchema() {
+/** The papers as ScholarlyArticles, each co-authored by the Person entity. */
+export function scholarlyArticleSchemas() {
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ScholarlyArticle',
+      name: 'X-Dancers: Group Choreography as Masked Completion of a Formation-Grounded Group Motion Tensor',
+      author: ['Yilin Wang', 'Siyuan Li'].map((name) => ({ '@type': 'Person', name }))
+        .concat([{ '@id': `${BASE_URL}/#person` } as any])
+        .concat(['Jing Wang', 'Hang Zhou', 'Hai Jiang', 'Li Cheng'].map((name) => ({ '@type': 'Person', name }))),
+      datePublished: '2027',
+      publisher: 'International Conference on Learning Representations (ICLR 2027)',
+      url: 'https://openreview.net/forum?id=qIfINwyZSV',
+      about: ['Group Choreography', 'Music-to-Dance Synthesis', 'Multi-Person Motion Generation', 'Masked Generative Modeling', 'Diffusion Models', 'Transformers'],
+      inLanguage: 'en',
+    },
+    scholarlyArticlePfia(),
+  ];
+}
+
+function scholarlyArticlePfia() {
   return {
     '@context': 'https://schema.org',
     '@type': 'ScholarlyArticle',

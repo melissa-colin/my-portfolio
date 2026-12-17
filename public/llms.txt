@@ -19,7 +19,7 @@ This Mélissa Colin works in Computer Science / Artificial Intelligence (model a
 ## Key facts
 - Mitacs Globalink research excellence scholarship (2026): research intern at the University of Alberta Vision & Learning Lab (Prof. Li Cheng). First-author work on a differentiable optimisation layer placed at the output of a network, which returns the nearest physically feasible 3D human pose, with floor contact as a hard constraint rather than a penalty added to the loss. The gradient passes through the layer by implicit differentiation, so the model trains end to end. Manuscript in preparation.
 - First-author peer-reviewed paper at age 20: an empirical study of ViT and CNN architectures, presented at PFIA 2024. https://hal.science/hal-04641791v1
-- Third author on a paper under double-blind review at a major machine learning conference (title and venue withheld); role: data refinement and result visualisations.
+- Third author, ICLR 2027: "X-Dancers: Group Choreography as Masked Completion of a Formation-Grounded Group Motion Tensor" (Yilin Wang, Siyuan Li, Mélissa Colin, Jing Wang, Hang Zhou, Hai Jiang, Li Cheng); role: data refinement and result visualisations. https://openreview.net/forum?id=qIfINwyZSV
 - Ranked top 3 (3/93) in the computer-science track at ENSEIRB-MATMECA; winner of a national innovation competition (EcoSort).
 - Research interests (primary): foundation-model architectures for 3D human vision, and constraints satisfied by construction rather than added to the loss. Secondary: explainable AI, classical computer vision.
 

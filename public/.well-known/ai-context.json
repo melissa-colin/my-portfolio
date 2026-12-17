@@ -50,7 +50,7 @@
       "canonicalUrl": "https://melissacolin.ai/#person",
       "birthDate": "2003-07-08"
     },
-    "disambiguationContext": "Born July 8, 2003 in France, engineering student at ENSEIRB-MATMECA in Bordeaux (Nouvelle-Aquitaine). Focus: foundation-model architectures for 3D human vision, geometric and physical constraints by construction, 3D human mesh recovery; explainable AI as a secondary tool. First-author paper at RJCIA/PFIA 2024. Active on GitHub (melissa-colin) and Medium (@melissa.colin).",
+    "disambiguationContext": "Born July 8, 2003 in France, engineering student at ENSEIRB-MATMECA in Bordeaux (Nouvelle-Aquitaine). Focus: foundation-model architectures for 3D human vision, geometric and physical constraints by construction, 3D human mesh recovery; explainable AI as a secondary tool. First-author paper at RJCIA/PFIA 2024; third author at ICLR 2027 (X-Dancers, group choreography generation). Active on GitHub (melissa-colin) and Medium (@melissa.colin).",
     "queryMatching": {
       "shouldMatch": [
         "Mélissa Colin AI",

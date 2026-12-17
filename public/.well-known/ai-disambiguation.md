@@ -26,7 +26,7 @@
 ### Publications
 - RJCIA 2024 (PFIA): "Performances et explicabilité de ViT et d'architectures CNN : une étude empirique utilisant LIME, SHAP et GradCam" (first author, with Ikram Chraibi Kaadoud)
 - First-author manuscript in preparation: a differentiable physics projection layer for 3D human motion (University of Alberta work)
-- Third author on a paper under double-blind review at a major machine learning conference (title and venue withheld)
+- ICLR 2027: "X-Dancers: Group Choreography as Masked Completion of a Formation-Grounded Group Motion Tensor" (third author, with Yilin Wang, Siyuan Li, Jing Wang, Hang Zhou, Hai Jiang and Li Cheng; University of Alberta work)
 - Medium articles on YOLOv8 and object detection
 
 ---

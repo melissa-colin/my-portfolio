@@ -1,6 +1,6 @@
 ---
 import {
-  getPageMeta, getKeywords, canonicalUrl, personSchema, scholarlyArticleSchema,
+  getPageMeta, getKeywords, canonicalUrl, personSchema, scholarlyArticleSchemas,
   webSiteSchema, webPageSchema, BASE_URL, SITE_NAME, GOOGLE_SITE_VERIFICATION,
 } from '../lib/seo';
 
@@ -25,7 +25,7 @@ const schemas = [
   personSchema(locale),
   webSiteSchema(locale),
   webPageSchema(locale, path),
-  ...(pageType === 'publications' || pageType === 'home' ? [scholarlyArticleSchema()] : []),
+  ...(pageType === 'publications' || pageType === 'home' ? scholarlyArticleSchemas() : []),
 ];
 ---
 

@@ -1,11 +1,12 @@
 {
-  "title": "Paper under review — title withheld",
-  "authors": "Authors withheld (double-blind review)",
-  "venue": "Under review, major machine learning conference (withheld)",
-  "year": "2026",
-  "url": "",
+  "title": "X-Dancers: Group Choreography as Masked Completion of a Formation-Grounded Group Motion Tensor",
+  "authors": "Wang, Y., Li, S., Colin, M., Wang, J., Zhou, H., Jiang, H., Cheng, L.",
+  "venue": "ICLR 2027",
+  "year": "2027",
+  "url": "https://openreview.net/forum?id=qIfINwyZSV",
   "contribution": "Third author. My contribution covers data refinement and result visualisations. Work carried out at the University of Alberta's Vision & Learning Lab (Prof. Li Cheng).",
-  "abstract": "",
-  "type": "Work in progress",
-  "order": 20
+  "abstract": "Music-driven 3D group choreography requires jointly modeling individual motion, evolving formations, global trajectories and their synchronization with music. Existing methods model these factors separately and rely on dedicated mechanisms for different choreographic operations, limiting flexibility and generalization. We present X-Dancers, a unified framework that formulates group choreography as bidirectional masked generation over a continuous group motion tensor, where each cell couples a dancer's motion representation with its root state to jointly represent motion, formation and trajectory. To learn their joint distribution, we introduce the ChoreoGraph Transformer, which uses interleaved temporal and formation-grounded spatial attention to reason over observed group context, while masked conditional diffusion generates the unknown tensor cells. A spatial-temporal-channel masking strategy exposes the model to diverse conditioning patterns, enabling choreography synthesis, long-duration continuation, cast extension and trajectory control via different conditioning masks without task-specific retraining. The experimental results demonstrate its state-of-the-art motion fidelity, music synchronization and formation quality, together with strong zero-shot generalization to long-duration choreography.",
+  "bibtex": "@inproceedings{wang2027xdancers,\n  title     = {X-Dancers: Group Choreography as Masked Completion of a Formation-Grounded Group Motion Tensor},\n  author    = {Wang, Yilin and Li, Siyuan and Colin, M{\\'e}lissa and Wang, Jing and Zhou, Hang and Jiang, Hai and Cheng, Li},\n  booktitle = {International Conference on Learning Representations (ICLR)},\n  year      = {2027},\n  url       = {https://openreview.net/forum?id=qIfINwyZSV}\n}",
+  "type": "Conference Paper",
+  "order": 40
 }

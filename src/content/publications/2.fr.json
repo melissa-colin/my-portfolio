@@ -1,11 +1,12 @@
 {
-  "title": "Article en relecture — titre non divulgué",
-  "authors": "Auteurs non divulgués (relecture en double aveugle)",
-  "venue": "En relecture, conférence majeure en apprentissage automatique (non divulguée)",
-  "year": "2026",
-  "url": "",
+  "title": "X-Dancers: Group Choreography as Masked Completion of a Formation-Grounded Group Motion Tensor",
+  "authors": "Wang, Y., Li, S., Colin, M., Wang, J., Zhou, H., Jiang, H., Cheng, L.",
+  "venue": "ICLR 2027",
+  "year": "2027",
+  "url": "https://openreview.net/forum?id=qIfINwyZSV",
   "contribution": "Troisième autrice. Ma contribution porte sur le raffinement des données et les visualisations de résultats. Travaux menés au Vision & Learning Lab de l'Université d'Alberta (Prof. Li Cheng).",
-  "abstract": "",
-  "type": "Travaux en cours",
-  "order": 20
+  "abstract": "La chorégraphie de groupe 3D guidée par la musique demande de modéliser conjointement le mouvement de chaque danseur, l'évolution des formations, les trajectoires globales et leur synchronisation avec la musique. Les méthodes existantes modélisent ces facteurs séparément et s'appuient sur des mécanismes dédiés à chaque opération chorégraphique, ce qui limite leur flexibilité et leur généralisation. Nous présentons X-Dancers, un cadre unifié qui formule la chorégraphie de groupe comme une génération masquée bidirectionnelle sur un tenseur continu de mouvement de groupe, où chaque cellule associe la représentation du mouvement d'un danseur à son état racine, pour représenter ensemble mouvement, formation et trajectoire. Pour apprendre leur distribution jointe, nous introduisons le ChoreoGraph Transformer, qui alterne une attention temporelle et une attention spatiale ancrée dans la formation pour raisonner sur le contexte de groupe observé, tandis qu'une diffusion conditionnelle masquée génère les cellules inconnues du tenseur. Une stratégie de masquage spatial, temporel et par canal expose le modèle à des conditionnements variés, ce qui permet la synthèse de chorégraphies, leur prolongation sur de longues durées, l'ajout de danseurs et le contrôle des trajectoires par de simples masques de conditionnement, sans réentraînement spécifique à chaque tâche. Les résultats expérimentaux montrent un état de l'art en fidélité du mouvement, en synchronisation avec la musique et en qualité des formations, ainsi qu'une bonne généralisation zero-shot aux chorégraphies de longue durée.",
+  "bibtex": "@inproceedings{wang2027xdancers,\n  title     = {X-Dancers: Group Choreography as Masked Completion of a Formation-Grounded Group Motion Tensor},\n  author    = {Wang, Yilin and Li, Siyuan and Colin, M{\\'e}lissa and Wang, Jing and Zhou, Hang and Jiang, Hai and Cheng, Li},\n  booktitle = {International Conference on Learning Representations (ICLR)},\n  year      = {2027},\n  url       = {https://openreview.net/forum?id=qIfINwyZSV}\n}",
+  "type": "Conférence",
+  "order": 40
 }
